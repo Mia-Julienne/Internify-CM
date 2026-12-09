@@ -1,0 +1,221 @@
+/* Internify CM Styles */
+
+/* Remove default centered layout */
+.App {
+  min-height: 100vh;
+}
+
+/* Post Card Styles */
+.post-card {
+  @apply bg-card rounded-xl border border-border/50 p-4 transition-all duration-300;
+}
+
+.post-card:hover {
+  @apply shadow-lg border-primary/30;
+}
+
+/* User Avatar Styles */
+.avatar-ring {
+  @apply ring-2 ring-primary/20 ring-offset-2 ring-offset-background;
+}
+
+/* Internship Card Premium Effect */
+.internship-premium {
+  position: relative;
+  overflow: hidden;
+}
+
+.internship-premium::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--accent)), hsl(var(--primary)));
+  background-size: 200% 200%;
+  animation: trace 3s ease infinite;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  border-radius: 0.75rem;
+  pointer-events: none;
+}
+
+@keyframes trace {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Chat Bubble Styles */
+.chat-bubble-sent {
+  @apply bg-primary text-primary-foreground rounded-2xl rounded-br-sm;
+}
+
+.chat-bubble-received {
+  @apply bg-muted text-foreground rounded-2xl rounded-bl-sm;
+}
+
+/* Notification Badge */
+.notification-badge {
+  @apply absolute -top-1 -right-1 h-5 w-5 rounded-full bg-destructive text-destructive-foreground text-xs flex items-center justify-center font-semibold;
+}
+
+/* Sidebar Navigation */
+.nav-item {
+  @apply flex items-center gap-3 px-4 py-3 rounded-lg text-muted-foreground transition-colors duration-200;
+}
+
+.nav-item:hover {
+  @apply bg-muted text-foreground;
+}
+
+.nav-item.active {
+  @apply bg-primary/10 text-primary font-medium;
+}
+
+/* Stats Card */
+.stats-card {
+  @apply bg-gradient-to-br from-primary/5 to-accent/5 rounded-xl p-4 border border-border/50;
+}
+
+/* Feed Container */
+.feed-container {
+  @apply max-w-2xl mx-auto;
+}
+
+/* Profile Cover */
+.profile-cover {
+  @apply h-48 md:h-64 bg-gradient-to-br from-primary/20 to-accent/20 relative overflow-hidden;
+}
+
+.profile-cover img {
+  @apply w-full h-full object-cover;
+}
+
+/* Skill Tag */
+.skill-tag {
+  @apply px-3 py-1 bg-primary/10 text-primary text-sm rounded-full font-medium;
+}
+
+/* Loading Spinner */
+.spinner {
+  @apply animate-spin h-5 w-5 border-2 border-primary border-t-transparent rounded-full;
+}
+
+/* Toast Customization */
+[data-sonner-toast] {
+  @apply font-sans;
+}
+
+/* Modal Backdrop */
+.modal-backdrop {
+  @apply fixed inset-0 bg-black/50 backdrop-blur-sm z-50;
+}
+
+/* Form Input Focus */
+input:focus, textarea:focus, select:focus {
+  @apply outline-none ring-2 ring-primary/50;
+}
+
+/* Button Loading State */
+.btn-loading {
+  @apply relative pointer-events-none;
+}
+
+.btn-loading::after {
+  content: '';
+  @apply absolute inset-0 flex items-center justify-center;
+  background: inherit;
+  border-radius: inherit;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 768px) {
+  .sidebar {
+    @apply fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-background;
+  }
+  
+  .sidebar-nav {
+    @apply flex justify-around py-2;
+  }
+  
+  .sidebar-nav .nav-item {
+    @apply flex-col gap-1 px-2 py-1 text-xs;
+  }
+}
+
+/* Dark Mode Adjustments */
+.dark .post-card {
+  @apply bg-card/50 backdrop-blur-sm;
+}
+
+.dark .glass {
+  @apply bg-black/60;
+}
+
+/* Typing Indicator */
+.typing-indicator {
+  @apply flex gap-1 p-2;
+}
+
+.typing-indicator span {
+  @apply w-2 h-2 bg-muted-foreground rounded-full animate-bounce;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+/* Skeleton Loading */
+.skeleton {
+  @apply bg-muted animate-pulse rounded;
+}
+
+/* Custom Scrollbar for Chat */
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/30 rounded-full;
+}
+
+/* Responsive Text */
+.text-responsive {
+  @apply text-sm md:text-base;
+}
+
+/* Card Grid */
+.card-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4;
+}
+
+/* Action Button Group */
+.action-group {
+  @apply flex items-center gap-1;
+}
+
+.action-btn {
+  @apply flex items-center gap-1 px-3 py-1.5 rounded-full text-sm text-muted-foreground transition-colors duration-200;
+}
+
+.action-btn:hover {
+  @apply bg-muted text-foreground;
+}
+
+.action-btn.liked {
+  @apply text-red-500;
+}
+
+.action-btn.reposted {
+  @apply text-green-500;
+}

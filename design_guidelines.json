@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "name": "Internify CM",
+    "tone": "Professional, Growth-Oriented, Trustworthy, Accessible",
+    "persona": "The Career Catalyst",
+    "emotional_goal": "Hope & Opportunity"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "brand": "Outfit, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "black": 900
+    },
+    "usage_rules": {
+      "headings": "Use Manrope. Tight tracking (-0.02em). bold or black weight for H1/H2.",
+      "body": "Use Inter. Relaxed line-height (1.6).",
+      "overline": "Uppercase, tracking-widest, text-xs, font-semibold."
+    }
+  },
+  "colors": {
+    "theme_strategy": "Forest & Acid",
+    "light_mode": {
+      "background": "210 40% 98%",
+      "foreground": "222 47% 11%",
+      "card": "0 0% 100%",
+      "card_foreground": "222 47% 11%",
+      "popover": "0 0% 100%",
+      "popover_foreground": "222 47% 11%",
+      "primary": "145 80% 25%",
+      "primary_foreground": "0 0% 100%",
+      "secondary": "140 30% 96%",
+      "secondary_foreground": "145 80% 25%",
+      "muted": "210 40% 96.1%",
+      "muted_foreground": "215.4 16.3% 46.9%",
+      "accent": "84 81% 44%",
+      "accent_foreground": "0 0% 100%",
+      "destructive": "0 84.2% 60.2%",
+      "destructive_foreground": "210 40% 98%",
+      "border": "214.3 31.8% 91.4%",
+      "input": "214.3 31.8% 91.4%",
+      "ring": "145 80% 25%"
+    },
+    "dark_mode": {
+      "background": "222 47% 11%",
+      "foreground": "210 40% 98%",
+      "card": "222 47% 11%",
+      "card_foreground": "210 40% 98%",
+      "popover": "222 47% 11%",
+      "popover_foreground": "210 40% 98%",
+      "primary": "142 70% 50%",
+      "primary_foreground": "144.9 80.4% 10%",
+      "secondary": "217.2 32.6% 17.5%",
+      "secondary_foreground": "210 40% 98%",
+      "muted": "217.2 32.6% 17.5%",
+      "muted_foreground": "215 20.2% 65.1%",
+      "accent": "84 81% 44%",
+      "accent_foreground": "210 40% 98%",
+      "destructive": "0 62.8% 30.6%",
+      "destructive_foreground": "210 40% 98%",
+      "border": "217.2 32.6% 17.5%",
+      "input": "217.2 32.6% 17.5%",
+      "ring": "142 70% 50%"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "usage": "Sticky Headers, Floating Navs, Toasts",
+      "classes": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border-b border-white/20 dark:border-white/10 shadow-sm"
+    },
+    "tracing_beam": {
+      "usage": "Premium Internship Cards, Featured Profiles",
+      "description": "A glowing gradient border that traces the container edge."
+    },
+    "gradients": {
+      "primary_gradient": "bg-gradient-to-br from-green-800 to-green-950",
+      "accent_gradient": "bg-gradient-to-r from-lime-500 to-green-500"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "glow": "shadow-[0_0_15px_rgba(22,163,74,0.3)]"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "grid_type": "Tetris Grid",
+      "description": "Asymmetrical grid mixing student faces, success stats, and bold typography.",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-8"
+    },
+    "dashboard_feed": {
+      "grid_type": "Control Room Grid",
+      "description": "Dense, data-correlated layout. Left sidebar (Profile), Center (Feed), Right (Recommendations).",
+      "classes": "grid grid-cols-1 md:grid-cols-4 gap-6"
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-12 md:gap-24"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "rounded-full px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1",
+      "secondary": "rounded-full px-8 py-6 border-2 border-input bg-transparent hover:bg-accent hover:text-accent-foreground transition-all duration-300"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground rounded-xl border border-border/50 shadow-sm hover:shadow-md transition-all duration-300",
+      "interactive": "cursor-pointer hover:border-primary/50 hover:shadow-lg group"
+    },
+    "inputs": {
+      "style": "h-12 rounded-lg border-input bg-background px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "image_urls": {
+    "hero_students": [
+      "https://images.unsplash.com/photo-1758270705290-62b6294dd044?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwdW5pdmVyc2l0eSUyMHN0dWRlbnRzJTIwc3R1ZHlpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzY3NDU5ODU5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758270705172-07b53627dfcb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxkaXZlcnNlJTIwdW5pdmVyc2l0eSUyMHN0dWRlbnRzJTIwc3R1ZHlpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzY3NDU5ODU5fDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "corporate_environment": [
+      "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjb3Jwb3JhdGUlMjBvZmZpY2UlMjB0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3Njc0NTk4NjF8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758518726869-01aff69a56e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBjb3Jwb3JhdGUlMjBvZmZpY2UlMjB0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3Njc0NTk4NjF8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "logos": [
+      "https://images.unsplash.com/photo-1759724369762-376e0a29478b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwdGVjaCUyMGNvbXBhbnklMjBsb2dvJTIwdmVjdG9yfGVufDB8fHx8MTc2NzQ1OTg2Mnww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1713990983242-e65d22c36f35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwdGVjaCUyMGNvbXBhbnklMjBsb2dvJTIwdmVjdG9yfGVufDB8fHx8MTc2NzQ1OTg2Mnww&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "instructions_to_main_agent": {
+    "setup": "Update /app/frontend/src/index.css with the provided HSL variables. Install 'lucide-react' for icons.",
+    "landing_page": "Build a high-conversion landing page using the 'Tetris Grid'. Use the 'hero_students' images. Implement a 'Glassmorphism' sticky header.",
+    "dashboard": "Implement the 'Control Room Grid' for the feed. Use 'Manrope' for all headings. Ensure the 'Primary Green' is used for the main 'Apply' buttons.",
+    "premium_feature": "Use the 'Tracing Beam' effect for the AI Recommendations card to make it feel premium.",
+    "mobile": "Ensure all grids collapse to 1 column on mobile. Images must have max-h-[80vh].",
+    "testing": "Add data-testid to all interactive elements (e.g., 'login-btn', 'apply-modal-trigger')."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
